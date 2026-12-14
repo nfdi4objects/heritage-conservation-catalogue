@@ -14,7 +14,17 @@ Die Daten sind in einer CSV-Tabelle strukturiert und über dieses GitHub-Repo pu
 
 ## Mitwirkende
 
-Kristina Fischer, Nathaly Witt, Jessica Preiß, Jörg Stelzner, Lasse Mempel-Länger, Andreas Puhl, Johanne Lefeldt, Reiner Göldner, Gudrun Schwenk, Elena Gómez-Sánches, Eva Schoel
+- Kristina Fischer – Leibniz-Zentrum für Archäologie (LEIZA) [![ORCID iD](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0009-0005-3991-1025)
+- Nathaly Witt – Leibniz-Zentrum für Archäologie (LEIZA) [![ORCID iD](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0009-0003-1063-0727)
+- Jessica Preiß – Generaldirektion kulturelles Erbe (GDKE) 
+- Andreas Puhl – Generaldirektion kulturelles Erbe (GDKE)
+- Lasse Mempel-Länger – Leibniz-Zentrum für Archäologie (LEIZA) [![ORCID iD](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0009-0001-5183-1635)
+- Johanne Lefeldt – Generaldirektion kulturelles Erbe (GDKE)
+- Jörg Stelzner - Leibniz-Zentrum für Archäologie (LEIZA) [![ORCID iD](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0003-1295-5894)
+- Gudrun Schwenk – Interessengemeinschaft für semantische Datenverarbeitung e.V. (IGSD)/ Verbundprojekt SODa [![ORCID iD](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0009-0002-3156-8339)
+- Elena Gómez Sánchez – Deutsches Bergbau-Museum Bochum (DBM)
+- Eva Schoel – Restaurierungszentrum Düsseldorf (RED) 
+- Reiner Göldner – Landesamt für Archäologie Sachsen (LfA)/ Verband der Landesarchäologen (VLA)
 
 ---
 
